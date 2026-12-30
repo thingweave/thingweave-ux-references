@@ -1,0 +1,161 @@
+{
+  "generated_for": "ThingWeave UX alignment",
+  "modules_count": 9,
+  "images_count": 22,
+  "sources": [
+    {
+      "module": "01-public-access",
+      "file": "assets/01-public-access/01-notion-publish-popover.png",
+      "product": "Notion",
+      "source_url": "https://www.notion.com/help/public-pages-and-web-publishing",
+      "note": "顶栏右上角常驻 Share 按钮，点击弹出 Share | Publish 双标签浮层，先给可视化预览卡片，再给一句人话标题与唯一蓝色主按钮。"
+    },
+    {
+      "module": "01-public-access",
+      "file": "assets/01-public-access/02-notion-publish-settings.png",
+      "product": "Notion",
+      "source_url": "https://www.notion.com/help/public-pages-and-web-publishing",
+      "note": "发布后在同一入口完成预览核对、变更发布与下线管理，用户只看「别人会看到什么」，不面对任何内部校验字段。"
+    },
+    {
+      "module": "02-project-management",
+      "file": "assets/02-project-management/01-linear-projects-overview.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/projects",
+      "note": "左侧导航把常用入口、工作区、团队层级拆得很清，项目内部用顶部水平标签（Overview / Activity / Signals / Issues）切换，右上角放全局动作。"
+    },
+    {
+      "module": "02-project-management",
+      "file": "assets/02-project-management/02-linear-projects-detail.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/projects",
+      "note": "项目元数据（状态、优先级、归属、关联文档）集中成轻量属性行，修改时弹出搜索选择器，不堆整屏表单。"
+    },
+    {
+      "module": "02-project-management",
+      "file": "assets/02-project-management/03-linear-custom-views.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/custom-views",
+      "note": "列表上方仅保留一条干净的筛选条与 Display 控制，按状态分组展示条目数，项目再多也不会挤爆首屏。"
+    },
+    {
+      "module": "03-workflow-decisions",
+      "file": "assets/03-workflow-decisions/01-linear-project-updates.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/project-updates",
+      "note": "用一眼能扫懂的状态灯（On track）配简短人话摘要，右上角仅放一个「Write update」主动作，历史记录按时间收起。"
+    },
+    {
+      "module": "03-workflow-decisions",
+      "file": "assets/03-workflow-decisions/02-linear-status-timeline.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/project-updates",
+      "note": "顶部显示项目标题与当前主视图，正文首块就是「Latest update」，把「现在进展如何」和「需要谁做什么」直接摆在第一屏。"
+    },
+    {
+      "module": "04-asset-reader-export",
+      "file": "assets/04-asset-reader-export/01-notion-export-menu.png",
+      "product": "Notion",
+      "source_url": "https://www.notion.com/help/export-your-content",
+      "note": "导出作为次级高频动作，安静收纳在右上角更多菜单里，副标直接写清支持的格式（PDF, HTML, Markdown），正文零干扰。"
+    },
+    {
+      "module": "04-asset-reader-export",
+      "file": "assets/04-asset-reader-export/02-notion-export-pdf.png",
+      "product": "Notion",
+      "source_url": "https://www.notion.com/help/export-your-content",
+      "note": "点开后只留 3–5 个大白话下拉项（格式、包含范围）与唯一蓝色 Export 主按钮，普通用户 2 秒完成下载。"
+    },
+    {
+      "module": "05-bom-sourcing-receipt",
+      "file": "assets/05-bom-sourcing-receipt/01-partsbox-bom-pricing.png",
+      "product": "PartsBox",
+      "source_url": "https://partsbox.com/",
+      "note": "每一行清晰展示器件、作用、库存、选中商家报价与行小计；未匹配或待核价行用留白和明确状态区分，不误标成 0 元。"
+    },
+    {
+      "module": "05-bom-sourcing-receipt",
+      "file": "assets/05-bom-sourcing-receipt/02-partsbox-meta-part.png",
+      "product": "PartsBox",
+      "source_url": "https://partsbox.com/",
+      "note": "等价替代件（Meta-part）详情页直观列出所有可互换型号与各自库存，硬件买手一眼就能判断断货后换哪个。"
+    },
+    {
+      "module": "05-bom-sourcing-receipt",
+      "file": "assets/05-bom-sourcing-receipt/05-partsbox-main.png",
+      "product": "PartsBox",
+      "source_url": "https://partsbox.com/",
+      "note": "顶部一级功能分类（零件 / 仓储 / 项目 / 采购 / 报表）克制干净，适合后续扩展个人零件库与库存管理。"
+    },
+    {
+      "module": "05-bom-sourcing-receipt",
+      "file": "assets/05-bom-sourcing-receipt/04-stripe-checkout-hosted.png",
+      "product": "Stripe",
+      "source_url": "https://docs.stripe.com/payments/checkout",
+      "note": "双栏视觉把「要付多少钱 / 包含什么」与「收货国家与表单」彻底拆开，字体层级清楚、信任感极强。"
+    },
+    {
+      "module": "06-agent-oauth-connect",
+      "file": "assets/06-agent-oauth-connect/01-github-authorized-oauth-apps.png",
+      "product": "GitHub",
+      "source_url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/reviewing-your-authorized-oauth-apps",
+      "note": "清晰用顶部标签区分不同接入类型，配一句大白话介绍用途。"
+    },
+    {
+      "module": "06-agent-oauth-connect",
+      "file": "assets/06-agent-oauth-connect/02-github-revoke-oauth-app.png",
+      "product": "GitHub",
+      "source_url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/reviewing-your-authorized-oauth-apps",
+      "note": "每条授权明确写清应用名、最近使用时间（Last used）与开发方，右上角提供醒目但克制的 Revoke all 与单项断开操作。"
+    },
+    {
+      "module": "06-agent-oauth-connect",
+      "file": "assets/06-agent-oauth-connect/03-vercel-integrations.png",
+      "product": "Vercel",
+      "source_url": "https://vercel.com/integrations",
+      "note": "用统一的卡片网格 + 顶部类型/分类筛选与搜索框展示可连接客户端，视觉整洁、零门槛扫描。"
+    },
+    {
+      "module": "07-templates-catalog",
+      "file": "assets/07-templates-catalog/01-vercel-templates.png",
+      "product": "Vercel",
+      "source_url": "https://vercel.com/templates",
+      "note": "大标题 + 一句副标 + 右上角搜索与 Filters，下方 3 列干净网格卡片，封面图 + 标题 + 两行简介，留白极其舒服。"
+    },
+    {
+      "module": "07-templates-catalog",
+      "file": "assets/07-templates-catalog/02-vercel-template-detail.png",
+      "product": "Vercel",
+      "source_url": "https://vercel.com/templates/next.js/nextjs-boilerplate",
+      "note": "详情页左侧「标题 + 一句话 + Deploy/View Demo 两个干净按钮 + 大图预览」，右侧纵向精简元信息栏（归属、用途、技术栈、许可）。"
+    },
+    {
+      "module": "08-onboarding-auth",
+      "file": "assets/08-onboarding-auth/02-notion-first-page.png",
+      "product": "Notion",
+      "source_url": "https://www.notion.com/help/create-your-first-page",
+      "note": "亮色克制的侧栏把高频入口列得非常直白，主区用清晰的板块入口（必读 / 模板 / 快速开始）承接新手，零压迫感。"
+    },
+    {
+      "module": "08-onboarding-auth",
+      "file": "assets/08-onboarding-auth/03-linear-create-issue.png",
+      "product": "Linear",
+      "source_url": "https://linear.app/docs/creating-issues",
+      "note": "新建弹窗只要求输入核心标题与一句话说明，其余可选参数全部收成底排小按钮或 `...` 菜单，右上角默认支持 Save as draft。"
+    },
+    {
+      "module": "09-quota-activity",
+      "file": "assets/09-quota-activity/02-vercel-pricing.png",
+      "product": "Vercel",
+      "source_url": "https://vercel.com/pricing",
+      "note": "大号价格数字 + 一句话定位 + 带小图标的精简权益清单，一眼看清免费版和付费版差在哪。"
+    },
+    {
+      "module": "09-quota-activity",
+      "file": "assets/09-quota-activity/01-stripe-billing.png",
+      "product": "Stripe",
+      "source_url": "https://stripe.com/billing",
+      "note": "用视觉高亮边框突出推荐档位（Best value），每档权益控制在 3–4 条以内，减少阅读负担。"
+    }
+  ]
+}
